@@ -1,0 +1,4 @@
+Risk description,Control type (CIS),Has the test failed,Risk Resolvment Direction,Evidence of the output
+"LNX-SRV01 baseline check pending execution",CIS 4.4,TRUE,Reduce,"Pending script run on LNX-SRV01"
+"WKSTN01 baseline check pending execution",CIS 4.5 / 4.7 / 10.1,TRUE,Reduce,"Pending script run on WKSTN01"
+"DC01 controls not tested in 2-VM lab",CIS 5.2 / 7.3,TRUE,Accept,"DC01 absent in VirtualBox Manager"
